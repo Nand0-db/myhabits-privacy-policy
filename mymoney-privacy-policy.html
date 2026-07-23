@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for MyMoney, a private and local-first personal finance application.">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Privacy Policy - MyMoney</title>
+  <style>
+    :root {
+      --bg: #08090a;
+      --panel: #111214;
+      --panel-2: #17181b;
+      --text: #f5f5f2;
+      --muted: #b7b8b3;
+      --line: rgba(255, 255, 255, 0.10);
+      --gold: #d8a83e;
+      --gold-soft: #f0cd78;
+      --shadow: 0 22px 70px rgba(0, 0, 0, 0.42);
+      --radius: 22px;
+      --max: 930px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% -10%, rgba(216, 168, 62, 0.14), transparent 34rem),
+        radial-gradient(circle at 100% 15%, rgba(216, 168, 62, 0.07), transparent 28rem),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--gold-soft);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #ffe2a2;
+    }
+
+    .shell {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+      padding: 42px 0 70px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 42px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: linear-gradient(145deg, rgba(26, 27, 30, 0.98), rgba(12, 13, 15, 0.98));
+      box-shadow: var(--shadow);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -95px;
+      top: -115px;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      border: 1px solid rgba(216, 168, 62, 0.24);
+      box-shadow:
+        0 0 0 32px rgba(216, 168, 62, 0.035),
+        0 0 0 70px rgba(216, 168, 62, 0.02);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .coin {
+      display: grid;
+      place-items: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      color: #15120b;
+      font-size: 29px;
+      font-weight: 800;
+      background: linear-gradient(145deg, #f3d783, #a9781d);
+      border: 2px solid #f2cf6c;
+      box-shadow:
+        inset 0 0 0 4px rgba(34, 25, 8, 0.22),
+        0 9px 28px rgba(216, 168, 62, 0.20);
+    }
+
+    .brand-name {
+      font-size: 21px;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--gold-soft);
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0;
+      font-size: clamp(36px, 7vw, 62px);
+      line-height: 1.04;
+      letter-spacing: -0.055em;
+    }
+
+    .lead {
+      max-width: 730px;
+      margin: 24px 0 0;
+      color: #d5d5d0;
+      font-size: 18px;
+    }
+
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .meta-item {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .meta-label {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .meta-value {
+      font-weight: 650;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 22px 0;
+      padding: 17px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .toc a {
+      padding: 7px 11px;
+      border: 1px solid rgba(216, 168, 62, 0.20);
+      border-radius: 999px;
+      color: #e8d29d;
+      background: rgba(216, 168, 62, 0.055);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .content {
+      padding: 10px 0 0;
+    }
+
+    section {
+      scroll-margin-top: 22px;
+      margin-top: 18px;
+      padding: 29px 31px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(20, 21, 24, 0.96), rgba(14, 15, 17, 0.96));
+      box-shadow: 0 11px 35px rgba(0, 0, 0, 0.18);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.025em;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+    }
+
+    p {
+      margin: 10px 0;
+      color: #d8d8d4;
+    }
+
+    ul {
+      margin: 12px 0;
+      padding-left: 22px;
+      color: #d8d8d4;
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    strong {
+      color: #fff;
+    }
+
+    code {
+      padding: 2px 6px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      color: #f4d68b;
+      background: rgba(255, 255, 255, 0.045);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    .notice {
+      margin-top: 16px;
+      padding: 17px 18px;
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      color: #e9e2cf;
+      background: rgba(216, 168, 62, 0.075);
+    }
+
+    footer {
+      padding: 34px 18px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .top-link {
+      display: inline-block;
+      margin-top: 8px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 680px) {
+      .shell {
+        width: min(calc(100% - 20px), var(--max));
+        padding-top: 18px;
+      }
+
+      .hero {
+        padding: 28px 22px;
+        border-radius: 22px;
+      }
+
+      .meta {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 23px 20px;
+        border-radius: 18px;
+      }
+
+      .toc {
+        padding: 13px;
+      }
+    }
+
+    @media print {
+      :root {
+        --bg: #fff;
+        --panel: #fff;
+        --panel-2: #fff;
+        --text: #111;
+        --muted: #555;
+        --line: #ddd;
+      }
+
+      body {
+        color: #111;
+        background: #fff;
+      }
+
+      .shell {
+        width: 100%;
+        padding: 0;
+      }
+
+      .hero,
+      section {
+        color: #111;
+        background: #fff;
+        box-shadow: none;
+      }
+
+      p,
+      ul {
+        color: #222;
+      }
+
+      .toc {
+        display: none;
+      }
+
+      a {
+        color: #111;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <main class="shell">
+    <header class="hero">
+      <div class="brand">
+        <div class="coin" aria-hidden="true">$</div>
+        <div class="brand-name">MyMoney</div>
+      </div>
+
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Your financial information stays under your control.</h1>
+      <p class="lead">
+        This Privacy Policy explains how MyMoney handles information inside the application,
+        including locally stored financial records, optional Google Drive backups, and Premium
+        access managed through Google Play.
+      </p>
+
+      <div class="meta" aria-label="Policy information">
+        <div class="meta-item">
+          <span class="meta-label">Last updated</span>
+          <span class="meta-value">July 23, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">MyMoney</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Developer</span>
+          <span class="meta-value">MyMoney</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact</span>
+          <span class="meta-value"><a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Policy sections">
+      <a href="#information">Information</a>
+      <a href="#local-storage">Local storage</a>
+      <a href="#drive">Google Drive</a>
+      <a href="#google-data">Google data</a>
+      <a href="#billing">Premium</a>
+      <a href="#sharing">Sharing</a>
+      <a href="#security">Security</a>
+      <a href="#deletion">Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="content">
+      <section id="scope">
+        <h2>1. Scope and purpose</h2>
+        <p>
+          MyMoney is a personal finance organization application designed to help users manually
+          record and review their own financial activity. The app follows a private, local-first
+          model: its core features can be used without creating a MyMoney account and without
+          sending the user's financial records to the developer.
+        </p>
+        <p>
+          Optional external services, such as Google Drive backup and Google Play Billing, are used
+          only when required for a feature selected by the user.
+        </p>
+      </section>
+
+      <section id="information">
+        <h2>2. Information handled by MyMoney</h2>
+        <p>MyMoney may store and process information that you enter directly into the app, including:</p>
+        <ul>
+          <li>income, expense, and transfer records;</li>
+          <li>transaction amounts, dates, times, descriptions, and categories;</li>
+          <li>wallets or accounts created inside the app, such as cash, bank, crypto, or broker wallets;</li>
+          <li>starting balances and calculated balances;</li>
+          <li>financial categories, category items, and hidden-category preferences;</li>
+          <li>notes and checklist items associated with financial records;</li>
+          <li>currency, decimal-display preferences, daily limits, and other app settings;</li>
+          <li>backup and restore metadata;</li>
+          <li>Premium entitlement status needed to enable paid features.</li>
+        </ul>
+        <p>
+          This information is used to display balances, organize records, calculate summaries,
+          generate personal reports, apply limits, restore backups, and provide the functions
+          requested by the user.
+        </p>
+      </section>
+
+      <section id="local-storage">
+        <h2>3. Local storage</h2>
+        <p>
+          By default, MyMoney stores financial records and preferences locally on your Android
+          device. MyMoney does not require a developer-hosted account for its main features.
+        </p>
+        <p>
+          If you uninstall the app, clear its storage, reset the device, or lose access to the
+          device, locally stored information may be lost unless you created a valid backup that
+          can be restored.
+        </p>
+        <div class="notice">
+          MyMoney does not automatically connect to your bank, payment card, crypto exchange, or
+          brokerage account. Financial information is entered and managed by the user inside the app.
+        </div>
+      </section>
+
+      <section id="drive">
+        <h2>4. Optional Google Drive backup</h2>
+        <p>
+          MyMoney may offer an optional backup and restore feature using the user's Google Drive
+          account. Google authorization is requested only when the user chooses to connect this feature.
+        </p>
+        <p>A MyMoney backup may contain:</p>
+        <ul>
+          <li>financial transactions and transfers;</li>
+          <li>wallets and starting balances;</li>
+          <li>categories and hidden-category settings;</li>
+          <li>notes and checklist items;</li>
+          <li>currency, decimal, daily-limit, and other supported preferences;</li>
+          <li>technical data required to validate and restore the backup.</li>
+        </ul>
+        <p>
+          The current private backup file is named <code>mymoney_latest_backup.json</code>.
+          New backups use MyMoney backup schema version 2, while the app may continue to restore
+          compatible backups created with schema version 1.
+        </p>
+        <p>
+          The backup is stored in Google Drive's application-specific data area
+          (<code>appDataFolder</code>). This area is intended for files created and managed by the
+          application and is not the same as granting MyMoney general access to the user's visible
+          Drive files.
+        </p>
+      </section>
+
+      <section id="google-data">
+        <h2>5. Google account and Google user data</h2>
+        <p>
+          MyMoney uses Google Sign-In and Google Drive authorization only to identify the account
+          selected by the user and to provide the requested backup and restore functions.
+          Authentication is handled through Google and Android services. MyMoney does not receive
+          or store your Google password.
+        </p>
+        <p>MyMoney requests only this Google Drive scope:</p>
+        <p><code>https://www.googleapis.com/auth/drive.appdata</code></p>
+        <p>This authorization is used only to:</p>
+        <ul>
+          <li>create or update a MyMoney backup;</li>
+          <li>check whether a MyMoney backup exists;</li>
+          <li>download and validate a MyMoney backup;</li>
+          <li>restore data after the user requests restoration;</li>
+          <li>replace the app's own previous backup when a new backup is created.</li>
+        </ul>
+        <p>
+          MyMoney does not use this access to read personal documents, photos, videos, spreadsheets,
+          or unrelated files in Google Drive.
+        </p>
+
+        <h3>Limited Use disclosure</h3>
+        <p>
+          MyMoney's use and transfer of information received from Google APIs adheres to the
+          Google API Services User Data Policy, including its Limited Use requirements.
+        </p>
+        <ul>
+          <li>Google user data is used only for user-facing backup and restore functionality.</li>
+          <li>Google user data is not sold or shared with advertisers or data brokers.</li>
+          <li>Google user data is not used for advertising, credit scoring, or lending decisions.</li>
+          <li>Google user data is not transferred to third parties except when required to provide a user-requested feature, protect security, comply with law, or with the user's valid consent.</li>
+          <li>Human access to Google user data is not permitted except where the user specifically requests support, where necessary for security or abuse investigation, or where required by law.</li>
+        </ul>
+      </section>
+
+      <section id="billing">
+        <h2>6. Premium features and Google Play Billing</h2>
+        <p>
+          MyMoney may offer Premium functions, including optional Google Drive backup or other
+          advanced features, through Google Play.
+        </p>
+        <p>
+          Payments, payment methods, subscription renewals, cancellations, and refunds are handled
+          by Google Play under Google's applicable terms. MyMoney does not receive or store full
+          credit-card, debit-card, or bank-payment details.
+        </p>
+        <p>
+          The app may receive limited purchase or entitlement information from Google Play to
+          determine whether Premium access is active, expired, cancelled, or restored.
+        </p>
+      </section>
+
+      <section id="collection">
+        <h2>7. Information MyMoney does not intentionally collect</h2>
+        <p>Unless a future feature is clearly disclosed before use, MyMoney does not intentionally:</p>
+        <ul>
+          <li>collect banking login credentials;</li>
+          <li>read SMS messages, email, contacts, call history, or unrelated device files;</li>
+          <li>sell financial records or Google user data;</li>
+          <li>use financial records for personalized advertising;</li>
+          <li>create advertising or creditworthiness profiles;</li>
+          <li>provide financial records to lenders, employers, insurers, or data brokers;</li>
+          <li>operate as a bank, broker, lender, exchange, payment processor, or financial adviser.</li>
+        </ul>
+      </section>
+
+      <section id="advice">
+        <h2>8. No financial, tax, or investment advice</h2>
+        <p>
+          MyMoney is an organizational tool. Calculations, summaries, limits, balances, and reports
+          are based on information entered by the user and may contain errors or omissions.
+        </p>
+        <p>
+          Nothing in MyMoney constitutes financial, legal, accounting, tax, credit, or investment
+          advice. Users remain responsible for verifying their records and making their own financial decisions.
+        </p>
+      </section>
+
+      <section id="analytics">
+        <h2>9. Advertising and analytics</h2>
+        <p>
+          MyMoney does not display third-party advertising and does not use financial records,
+          notes, checklists, or Google Drive backup data for personalized advertising.
+        </p>
+        <p>
+          If analytics, advertising, crash-reporting, or other external diagnostic services are
+          introduced in the future, this Privacy Policy and the relevant in-app disclosures will
+          be updated before those services are used in a way that changes the handling of user data.
+        </p>
+      </section>
+
+      <section id="sharing">
+        <h2>10. Sharing and external services</h2>
+        <p>MyMoney does not share personal financial data with third parties for commercial purposes.</p>
+        <p>Communication with external services may occur only when needed for selected functions, including:</p>
+        <ul>
+          <li>Google Play, for purchases and Premium entitlement management;</li>
+          <li>Google Sign-In, for account selection and authorization;</li>
+          <li>Google Drive, for optional backup and restore;</li>
+          <li>Android system services needed for storage, security, permissions, and app operation.</li>
+        </ul>
+        <p>
+          Information may be disclosed when required by applicable law, valid legal process, or
+          where reasonably necessary to protect users, the application, or the developer from fraud,
+          abuse, or security threats.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>11. Security</h2>
+        <p>
+          MyMoney applies reasonable technical and organizational measures designed to protect data
+          handled by the app. Backup content is validated before a restore replaces local information.
+        </p>
+        <p>
+          No method of storage or transmission is completely secure. Users are responsible for
+          protecting their device, Google account, screen lock, and account-recovery methods.
+        </p>
+        <p>Recommended precautions include:</p>
+        <ul>
+          <li>using a secure device lock;</li>
+          <li>keeping Android and MyMoney updated;</li>
+          <li>protecting the connected Google account with strong authentication;</li>
+          <li>creating backups periodically;</li>
+          <li>reviewing financial entries and balances for accuracy.</li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>12. Data retention</h2>
+        <p>
+          Local financial information remains on the device until the user edits or deletes it,
+          clears application storage, resets the app, or uninstalls MyMoney.
+        </p>
+        <p>
+          A Google Drive backup remains in the user's application-specific Drive storage until it is
+          replaced, deleted through supported app functionality, removed through the user's Google
+          account controls, or otherwise removed by Google under its own policies.
+        </p>
+      </section>
+
+      <section id="deletion">
+        <h2>13. Data deletion and account disconnection</h2>
+        <p>Users can remove MyMoney information by:</p>
+        <ul>
+          <li>deleting individual transactions, notes, checklist items, wallets, or categories inside the app where supported;</li>
+          <li>using reset or deletion controls available in MyMoney;</li>
+          <li>clearing MyMoney's storage from Android settings;</li>
+          <li>uninstalling the application;</li>
+          <li>deleting the MyMoney backup or revoking MyMoney's Google account access.</li>
+        </ul>
+        <p>
+          Revoking Google authorization prevents future Drive access but does not automatically
+          restore or preserve local data. Deleting a backup means that backup can no longer be used
+          for restoration.
+        </p>
+        <p>
+          For questions about deletion or access revocation, contact
+          <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>14. Children</h2>
+        <p>
+          MyMoney is not specifically directed to children under 13. It is intended as a general
+          personal finance organization tool. Parents or guardians who believe a child has provided
+          information inappropriately may contact the developer for guidance.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>15. Privacy rights and user control</h2>
+        <p>
+          Depending on applicable law, users may have rights relating to access, correction, deletion,
+          restriction, or objection. Because MyMoney primarily stores information locally, many of
+          these controls can be exercised directly by editing or deleting information on the device.
+        </p>
+        <p>
+          Requests sent to the developer must include enough information to understand the request.
+          The developer may be unable to retrieve data that exists only on the user's device or in
+          the user's private Google Drive application storage without user-provided access or cooperation.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>16. Changes to this Privacy Policy</h2>
+        <p>
+          This Privacy Policy may be updated when MyMoney adds features, changes how information is
+          handled, or must address legal or platform requirements.
+        </p>
+        <p>
+          The “Last updated” date will be revised when changes are published. Material changes may
+          also be communicated inside the app or through the application's official store listing
+          when appropriate.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>17. Contact</h2>
+        <p>Questions about this Privacy Policy or MyMoney's handling of information can be sent to:</p>
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a><br>
+          <strong>Application:</strong> MyMoney<br>
+          <strong>Package:</strong> <code>cl.fesedebar.mymoney</code>
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      <p>© 2026 MyMoney. All rights reserved.</p>
+      <a class="top-link" href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>
