@@ -1,729 +1,230 @@
+
+
+
+
+
+
+
+
+
+
+solo deja el final, dame las respuestas
+
+
+
+cual es el pasckage name final como es
+
+como la dejo como web
+
+asi quedo cual sera el link
+
+
+estoy configurando play console vamos para la app mymoney dame las respuestas
+
+sobre la imagen agrego algo mas ? mymoney tiene bloqueo biometrico, google drive
+
+que pongo ahi, respuestas cortas
+
+
+por que no la de abajo
+
+Perfecto. Sube primero el AAB release al track interno y pruébalo desde Google Play.
+
+⚠️ Antes de probar Google Sign-In desde esa instalación, revisa el SHA-1 de App signing key certificate en:
+
+Play Console → Test and release → App integrity → App signing
+La app instalada desde Play puede quedar firmada por Google con un SHA-1 distinto al release local. Ese SHA-1 también debe existir en Google Cloud como cliente Android para:
+
+Package: cl.fesedebar.mymoney
+Google indica que, al usar Play App Signing, debes copiar la huella de la clave de firma desde Play Console y registrarla en el proveedor de API/OAuth. 
+
+Después probaremos:
+
+Instalación desde el enlace interno.
+
+Apertura de MyMoney.
+
+Estado de Premium en release.
+
+Inicio de sesión con Google.
+
+Backup y Restore.
+
+Luego terminamos Sign in details con un acceso real para revisión.
+
+
+https://nand0-db.github.io/mymoney/index.html  usa el estilo de esto para modificar la de myhabit este estilo esta mejor https://nand0-db.github.io/myhabits-privacy-policy/
+
+Listo. Adapté la política de MyHabits al estilo visual premium de MyMoney: fondo oscuro, encabezado destacado, tarjetas por sección, navegación rápida, diseño responsive y acentos verdes propios de MyHabits. 
+
+También actualicé contenido que estaba desfasado:
+
+Backup de audios compatible con Google Drive.
+
+Uso explícito de drive.appdata.
+
+appDataFolder.
+
+Biometría, checklist, Daily Review, Focus, misiones y badges.
+
+Package final: cl.fesedebar.myhabitsplusone.
+
+Fecha: 23 de julio de 2026.
+
+Descargar nuevo HTML de MyHabits
+
+En GitHub, reemplaza el index.html actual del repositorio myhabits-privacy-policy por este archivo y asegúrate de que quede nombrado exactamente:
+
+index.html
+
+
+
+
+myhabits-index.html
+HTML
+
+
+hoy 13:43
+deje mymoney junto a my habit esta "https://nand0-db.github.io/myhabits-privacy-policy/! es la unica politica de privacidad hay que actualizarla para lo que tiene mymoney todo en uno, dame el index.html actualizado premium
+
+Listo. Actualicé el index.html único para que cubra MyHabits + MyMoney bajo una sola política de privacidad, manteniendo el estilo premium oscuro de MyMoney. 
+
+Incluye:
+
+MyHabits y MyMoney en una sola política.
+
+Uso conjunto o distribución separada de ambas apps.
+
+Datos de hábitos, tareas, reviews, Focus y Daily Review.
+
+Voz y archivos de audio.
+
+Datos financieros, billeteras, ingresos, gastos y transferencias.
+
+Google Drive con drive.appdata y appDataFolder.
+
+Backup MyMoney mymoney_latest_backup.json.
+
+Premium y Google Play Billing.
+
+Biometría.
+
+Notificaciones.
+
+Sin publicidad de terceros.
+
+Limited Use de Google APIs.
+
+Eliminación y retención de datos.
+
+Ambos packages:
+
+cl.fesedebar.myhabitsplusone
+
+cl.fesedebar.mymoney
+
+Fecha actualizada a August 15, 2026.
+
+Diseño combinado verde MyHabits + dorado MyMoney.
+
+Descargar index.html actualizado
+
+Ahora reemplaza el index.html del repositorio myhabits-privacy-policy por este y tu URL seguirá siendo exactamente:
+
+https://nand0-db.github.io/myhabits-privacy-policy/
+
+
+
+
+index.html
+HTML
+
+
+index.html
+
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for MyHabits, a private and local-first habit and task management application.">
-  <meta name="theme-color" content="#080a09">
-  <title>Privacy Policy - MyHabits</title>
+  <meta name="description" content="Unified Privacy Policy for MyHabits and MyMoney.">
+  <meta name="theme-color" content="#08090a">
+  <title>Privacy Policy - MyHabits & MyMoney</title>
   <style>
-    :root {
-      --bg: #070908;
-      --panel: #101311;
-      --panel-2: #171b18;
-      --text: #f5f7f4;
-      --muted: #b4bbb5;
-      --line: rgba(255, 255, 255, 0.10);
-      --accent: #73c889;
-      --accent-soft: #a8e6b7;
-      --accent-deep: #2f7f49;
-      --shadow: 0 22px 70px rgba(0, 0, 0, 0.42);
-      --radius: 22px;
-      --max: 930px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      color: var(--text);
-      background:
-        radial-gradient(circle at 10% -10%, rgba(115, 200, 137, 0.14), transparent 34rem),
-        radial-gradient(circle at 100% 15%, rgba(115, 200, 137, 0.07), transparent 28rem),
-        var(--bg);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.72;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent-soft);
-      text-decoration-thickness: 1px;
-      text-underline-offset: 3px;
-    }
-
-    a:hover {
-      color: #d4f6dc;
-    }
-
-    .shell {
-      width: min(calc(100% - 32px), var(--max));
-      margin: 0 auto;
-      padding: 42px 0 70px;
-    }
-
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: 42px;
-      border: 1px solid var(--line);
-      border-radius: 30px;
-      background: linear-gradient(145deg, rgba(25, 29, 26, 0.98), rgba(11, 13, 12, 0.98));
-      box-shadow: var(--shadow);
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      right: -95px;
-      top: -115px;
-      width: 300px;
-      height: 300px;
-      border-radius: 50%;
-      border: 1px solid rgba(115, 200, 137, 0.24);
-      box-shadow:
-        0 0 0 32px rgba(115, 200, 137, 0.035),
-        0 0 0 70px rgba(115, 200, 137, 0.02);
-      pointer-events: none;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-
-    .mark {
-      display: grid;
-      place-items: center;
-      width: 56px;
-      height: 56px;
-      border-radius: 18px;
-      color: #071209;
-      font-size: 18px;
-      font-weight: 900;
-      letter-spacing: -0.05em;
-      background: linear-gradient(145deg, #b6efc3, #4aa766);
-      border: 1px solid #b7edc2;
-      box-shadow:
-        inset 0 0 0 4px rgba(8, 36, 15, 0.18),
-        0 9px 28px rgba(74, 167, 102, 0.20);
-    }
-
-    .brand-name {
-      font-size: 21px;
-      font-weight: 750;
-      letter-spacing: -0.02em;
-    }
-
-    .eyebrow {
-      margin: 0 0 8px;
-      color: var(--accent-soft);
-      font-size: 13px;
-      font-weight: 750;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      max-width: 730px;
-      margin: 0;
-      font-size: clamp(36px, 7vw, 62px);
-      line-height: 1.04;
-      letter-spacing: -0.055em;
-    }
-
-    .lead {
-      max-width: 750px;
-      margin: 24px 0 0;
-      color: #d4d9d4;
-      font-size: 18px;
-    }
-
-    .meta {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-top: 30px;
-    }
-
-    .meta-item {
-      padding: 14px 16px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: rgba(255, 255, 255, 0.025);
-    }
-
-    .meta-label {
-      display: block;
-      margin-bottom: 3px;
-      color: var(--muted);
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    .meta-value {
-      font-weight: 650;
-    }
-
-    .toc {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin: 22px 0;
-      padding: 17px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.025);
-    }
-
-    .toc a {
-      padding: 7px 11px;
-      border: 1px solid rgba(115, 200, 137, 0.20);
-      border-radius: 999px;
-      color: #c7e8cf;
-      background: rgba(115, 200, 137, 0.055);
-      font-size: 13px;
-      text-decoration: none;
-    }
-
-    .content {
-      padding: 10px 0 0;
-    }
-
-    section {
-      scroll-margin-top: 22px;
-      margin-top: 18px;
-      padding: 29px 31px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: linear-gradient(180deg, rgba(19, 23, 20, 0.96), rgba(13, 16, 14, 0.96));
-      box-shadow: 0 11px 35px rgba(0, 0, 0, 0.18);
-    }
-
-    h2 {
-      margin: 0 0 12px;
-      font-size: 24px;
-      line-height: 1.25;
-      letter-spacing: -0.025em;
-    }
-
-    h3 {
-      margin: 22px 0 8px;
-      font-size: 17px;
-    }
-
-    p {
-      margin: 10px 0;
-      color: #d7dbd7;
-    }
-
-    ul {
-      margin: 12px 0;
-      padding-left: 22px;
-      color: #d7dbd7;
-    }
-
-    li + li {
-      margin-top: 6px;
-    }
-
-    strong {
-      color: #fff;
-    }
-
-    code {
-      padding: 2px 6px;
-      border: 1px solid var(--line);
-      border-radius: 7px;
-      color: #bde9c8;
-      background: rgba(255, 255, 255, 0.045);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.92em;
-    }
-
-    .notice {
-      margin-top: 16px;
-      padding: 17px 18px;
-      border-left: 3px solid var(--accent);
-      border-radius: 12px;
-      color: #e4eee6;
-      background: rgba(115, 200, 137, 0.075);
-    }
-
-    footer {
-      padding: 34px 18px 0;
-      color: var(--muted);
-      text-align: center;
-      font-size: 14px;
-    }
-
-    .top-link {
-      display: inline-block;
-      margin-top: 8px;
-      text-decoration: none;
-    }
-
-    @media (max-width: 680px) {
-      .shell {
-        width: min(calc(100% - 20px), var(--max));
-        padding-top: 18px;
-      }
-
-      .hero {
-        padding: 28px 22px;
-        border-radius: 22px;
-      }
-
-      .meta {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 23px 20px;
-        border-radius: 18px;
-      }
-
-      .toc {
-        padding: 13px;
-      }
-    }
-
-    @media print {
-      :root {
-        --bg: #fff;
-        --panel: #fff;
-        --panel-2: #fff;
-        --text: #111;
-        --muted: #555;
-        --line: #ddd;
-      }
-
-      body {
-        color: #111;
-        background: #fff;
-      }
-
-      .shell {
-        width: 100%;
-        padding: 0;
-      }
-
-      .hero,
-      section {
-        color: #111;
-        background: #fff;
-        box-shadow: none;
-      }
-
-      p,
-      ul {
-        color: #222;
-      }
-
-      .toc {
-        display: none;
-      }
-
-      a {
-        color: #111;
-      }
-    }
+    :root{--bg:#070809;--panel:#101214;--text:#f6f7f4;--muted:#b8bcb7;--line:rgba(255,255,255,.1);--green:#78cf90;--green2:#b7edc4;--gold:#d9aa45;--gold2:#f1d281;--max:980px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 7% -8%,rgba(120,207,144,.14),transparent 34rem),radial-gradient(circle at 100% 10%,rgba(217,170,69,.12),transparent 31rem),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.72;-webkit-font-smoothing:antialiased}a{color:var(--green2);text-underline-offset:3px}.shell{width:min(calc(100% - 32px),var(--max));margin:auto;padding:42px 0 72px}.hero{position:relative;overflow:hidden;padding:44px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(145deg,rgba(24,27,27,.98),rgba(11,12,14,.98));box-shadow:0 24px 80px rgba(0,0,0,.44)}.hero:after{content:"";position:absolute;right:-120px;top:-140px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(217,170,69,.22);box-shadow:0 0 0 34px rgba(217,170,69,.03),0 0 0 72px rgba(120,207,144,.018)}.brands{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:10px;padding:9px 13px 9px 9px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.035);font-weight:760}.icon{display:grid;place-items:center;width:38px;height:38px;font-weight:900}.habits .icon{border-radius:12px;color:#07120a;background:linear-gradient(145deg,#c7f4d0,#53ae6c)}.money .icon{border-radius:50%;font-size:22px;color:#171108;background:linear-gradient(145deg,#f3d784,#aa791e);border:1px solid #f1cf6c}.eyebrow{margin:0 0 8px;color:#d7ddd7;font-size:13px;font-weight:760;letter-spacing:.14em;text-transform:uppercase;position:relative;z-index:1}h1{margin:0;max-width:820px;font-size:clamp(38px,7vw,64px);line-height:1.03;letter-spacing:-.058em;position:relative;z-index:1}.grad{background:linear-gradient(90deg,var(--green2),#f4db9a);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:800px;margin:24px 0 0;color:#d7dad6;font-size:18px;position:relative;z-index:1}.meta,.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.meta{margin-top:31px;position:relative;z-index:1}.meta>div,.mini{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.027)}.label{display:block;margin-bottom:3px;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.toc{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0;padding:17px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.024)}.toc a{padding:7px 11px;border:1px solid rgba(255,255,255,.11);border-radius:999px;color:#daddd9;background:rgba(255,255,255,.025);font-size:13px;text-decoration:none}section{scroll-margin-top:22px;margin-top:18px;padding:30px 32px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(19,22,22,.97),rgba(13,15,16,.97));box-shadow:0 12px 38px rgba(0,0,0,.19)}section.h{border-left:2px solid rgba(120,207,144,.5)}section.m{border-left:2px solid rgba(217,170,69,.52)}h2{margin:0 0 12px;font-size:24px;line-height:1.25;letter-spacing:-.028em}h3{margin:20px 0 8px;font-size:17px}p,ul{color:#d7dad6}ul{padding-left:22px}.notice{margin-top:16px;padding:17px 18px;border-left:3px solid var(--green);border-radius:12px;background:rgba(120,207,144,.068);color:#e7eee8}.notice.gold{border-left-color:var(--gold);background:rgba(217,170,69,.07)}code{padding:2px 6px;border:1px solid var(--line);border-radius:7px;color:#f2d789;background:rgba(255,255,255,.045)}footer{text-align:center;color:var(--muted);padding:36px 18px 0;font-size:14px}.badges{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.badges span{padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.024)}@media(max-width:720px){.shell{width:min(calc(100% - 20px),var(--max));padding-top:18px}.hero{padding:29px 22px;border-radius:22px}.meta,.duo{grid-template-columns:1fr}section{padding:23px 20px;border-radius:18px}.toc{padding:13px}}
   </style>
 </head>
 <body id="top">
-  <main class="shell">
-    <header class="hero">
-      <div class="brand">
-        <div class="mark" aria-hidden="true">+1%</div>
-        <div class="brand-name">MyHabits</div>
-      </div>
-
-      <p class="eyebrow">Privacy Policy</p>
-      <h1>Your habits, reflections, and progress stay under your control.</h1>
-      <p class="lead">
-        This Privacy Policy explains how MyHabits handles information inside the application,
-        including locally stored habits and tasks, voice notes, biometric protection, optional
-        Google Drive backups, and Premium access managed through Google Play.
-      </p>
-
-      <div class="meta" aria-label="Policy information">
-        <div class="meta-item">
-          <span class="meta-label">Last updated</span>
-          <span class="meta-value">July 23, 2026</span>
-        </div>
-        <div class="meta-item">
-          <span class="meta-label">Application</span>
-          <span class="meta-value">MyHabits</span>
-        </div>
-        <div class="meta-item">
-          <span class="meta-label">Developer</span>
-          <span class="meta-value">Fernando</span>
-        </div>
-        <div class="meta-item">
-          <span class="meta-label">Contact</span>
-          <span class="meta-value"><a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a></span>
-        </div>
-      </div>
-    </header>
-
-    <nav class="toc" aria-label="Policy sections">
-      <a href="#information">Information</a>
-      <a href="#local-storage">Local storage</a>
-      <a href="#drive">Google Drive</a>
-      <a href="#audio">Voice notes</a>
-      <a href="#biometric">Biometrics</a>
-      <a href="#billing">Premium</a>
-      <a href="#sharing">Sharing</a>
-      <a href="#security">Security</a>
-      <a href="#deletion">Deletion</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <div class="content">
-      <section id="scope">
-        <h2>1. Scope and purpose</h2>
-        <p>
-          MyHabits is a personal organization application for habits, one-time tasks, reviews,
-          voice notes, Focus sessions, progress tracking, reminders, rankings, missions, badges,
-          and optional Google Drive backup.
-        </p>
-        <p>
-          The app follows a private, local-first model. Its principal features can be used without
-          creating a MyHabits account and without sending the user's habits, tasks, reviews, or
-          progress records to the developer.
-        </p>
-      </section>
-
-      <section id="information">
-        <h2>2. Information handled by MyHabits</h2>
-        <p>MyHabits may store and process information that you enter directly into the app, including:</p>
-        <ul>
-          <li>your in-app display name;</li>
-          <li>habits and one-time tasks;</li>
-          <li>scheduled dates, times, durations, reminders, and pauses;</li>
-          <li>habit completions, calendar history, streaks, and progress statistics;</li>
-          <li>written reviews, checklist items, and voice notes;</li>
-          <li>Focus sessions and related progress;</li>
-          <li>missions, rankings, and badges earned inside the app;</li>
-          <li>selected visual theme and application preferences;</li>
-          <li>local security and biometric-lock settings;</li>
-          <li>a profile image, if you choose to add one;</li>
-          <li>backup, restore, and Premium entitlement information.</li>
-        </ul>
-        <p>
-          This information is used to organize habits and tasks, activate reminders, display
-          calendars and progress, generate statistics and rankings, save reflections, provide
-          Focus functions, apply the selected visual experience, and restore information when
-          requested by the user.
-        </p>
-      </section>
-
-      <section id="local-storage">
-        <h2>3. Local storage</h2>
-        <p>
-          By default, MyHabits stores habits, tasks, history, reviews, voice notes, profile data,
-          settings, progress, missions, badges, and preferences locally on your Android device.
-        </p>
-        <p>
-          MyHabits does not require a developer-hosted account for its core features. If you
-          uninstall the app, clear its storage, reset the device, or lose access to the device,
-          locally stored information may be lost unless you created a valid backup.
-        </p>
-        <div class="notice">
-          Your habits and personal reflections are not automatically uploaded. Google Drive is
-          used only when you explicitly choose to connect and use backup or restore.
-        </div>
-      </section>
-
-      <section id="drive">
-        <h2>4. Optional Google Drive backup</h2>
-        <p>
-          MyHabits may provide an optional backup and restore feature through the user's Google
-          Drive account. Google authorization is requested only when the user chooses to connect
-          this feature.
-        </p>
-        <p>A supported backup may include:</p>
-        <ul>
-          <li>habits and one-time tasks;</li>
-          <li>completion history, day overrides, pauses, and reviews;</li>
-          <li>supported preferences and data required to restore the application;</li>
-          <li>supported voice-note audio files and their backup metadata.</li>
-        </ul>
-        <p>
-          Backup content is validated before restoration. MyHabits may maintain compatibility with
-          older supported backup formats where technically possible.
-        </p>
-        <p>
-          The backup is stored in Google Drive's application-specific data area
-          (<code>appDataFolder</code>). This does not grant MyHabits general access to the user's
-          visible Drive files.
-        </p>
-      </section>
-
-      <section id="google-data">
-        <h2>5. Google account and Google user data</h2>
-        <p>
-          MyHabits uses Google Sign-In and Google Drive authorization only to identify the account
-          selected by the user and provide the requested backup and restore functions.
-          Authentication is handled through Google and Android services. MyHabits does not receive
-          or store your Google password.
-        </p>
-        <p>MyHabits requests only the application-data scope needed for private backup storage:</p>
-        <p><code>https://www.googleapis.com/auth/drive.appdata</code></p>
-        <p>This authorization is used only to:</p>
-        <ul>
-          <li>create or update MyHabits backups;</li>
-          <li>check whether a compatible backup exists;</li>
-          <li>download and validate a backup;</li>
-          <li>restore data after the user requests restoration;</li>
-          <li>manage files created by MyHabits in its private application-data area.</li>
-        </ul>
-        <p>
-          MyHabits does not use this access to read personal documents, photos, videos,
-          spreadsheets, or unrelated files in Google Drive.
-        </p>
-
-        <h3>Limited Use disclosure</h3>
-        <p>
-          MyHabits' use and transfer of information received from Google APIs adheres to the
-          Google API Services User Data Policy, including its Limited Use requirements.
-        </p>
-        <ul>
-          <li>Google user data is used only for user-facing backup and restore functionality.</li>
-          <li>Google user data is not sold or shared with advertisers or data brokers.</li>
-          <li>Google user data is not used for advertising or profiling.</li>
-          <li>Google user data is not transferred to third parties except where necessary for a user-requested function, security, legal compliance, or valid user consent.</li>
-          <li>Human access is not permitted except for user-requested support, security or abuse investigation, or legal compliance.</li>
-        </ul>
-      </section>
-
-      <section id="audio">
-        <h2>6. Voice notes and audio files</h2>
-        <p>
-          If you use voice notes, MyHabits may record and store audio files on your device.
-          Voice notes may be associated with habits, one-time tasks, or dated reviews.
-        </p>
-        <p>
-          Audio is used only to save and play the reflections you record. MyHabits does not use
-          voice-note content for advertising, profiling, or automatic marketing analysis.
-        </p>
-        <p>
-          Supported audio files may be included in an optional Google Drive backup when the backup
-          feature is connected and the upload is completed successfully.
-        </p>
-      </section>
-
-      <section id="profile">
-        <h2>7. Profile image</h2>
-        <p>
-          If you choose to add a profile image, MyHabits may resize, optimize, or crop it to fit
-          the application's visual format and reduce memory usage.
-        </p>
-        <p>
-          The profile image is used only inside MyHabits and remains locally stored unless a future
-          supported backup format explicitly includes it.
-        </p>
-      </section>
-
-      <section id="biometric">
-        <h2>8. Biometric and device protection</h2>
-        <p>
-          MyHabits may provide an optional biometric or device-lock feature using Android system
-          security, such as fingerprint, face authentication, PIN, pattern, or device credentials.
-        </p>
-        <p>
-          MyHabits does not receive or store biometric templates. Biometric verification is
-          performed by the Android operating system and compatible device hardware.
-        </p>
-      </section>
-
-      <section id="notifications">
-        <h2>9. Notifications</h2>
-        <p>
-          MyHabits may send notifications for habit reminders, one-time tasks, Focus sessions,
-          Daily Review, postponements, and other user-configured events.
-        </p>
-        <p>
-          On supported Android versions, the app asks for notification permission. Notifications
-          can be adjusted or disabled from MyHabits and Android system settings.
-        </p>
-      </section>
-
-      <section id="billing">
-        <h2>10. Premium features and Google Play Billing</h2>
-        <p>
-          MyHabits may offer Premium features through Google Play, including advanced rankings,
-          voice functions, Google Drive backup, visual options, or other advanced capabilities.
-        </p>
-        <p>
-          Payments, payment methods, subscriptions, renewals, cancellations, and refunds are handled
-          by Google Play. MyHabits does not receive or store full credit-card, debit-card, or banking details.
-        </p>
-        <p>
-          The app may receive limited purchase or entitlement information from Google Play to
-          determine whether Premium access is active, expired, cancelled, or restored.
-        </p>
-      </section>
-
-      <section id="missions">
-        <h2>11. Missions, rankings, and badges</h2>
-        <p>
-          MyHabits may calculate missions, rankings, streaks, consistency indicators, and badges
-          from the user's activity inside the app.
-        </p>
-        <p>
-          These results are used only to display personal progress and motivation inside MyHabits.
-          They are not sold or shared with third parties for advertising or commercial profiling.
-        </p>
-      </section>
-
-      <section id="collection">
-        <h2>12. Information MyHabits does not intentionally collect</h2>
-        <p>Unless a future feature is clearly disclosed before use, MyHabits does not intentionally:</p>
-        <ul>
-          <li>read contacts, email, SMS messages, call history, or unrelated device files;</li>
-          <li>sell habits, reviews, voice notes, progress records, or Google user data;</li>
-          <li>use personal activity records for personalized advertising;</li>
-          <li>create advertising, employment, insurance, or creditworthiness profiles;</li>
-          <li>share profile images or audio files with data brokers;</li>
-          <li>listen to or transcribe recordings for advertising purposes.</li>
-        </ul>
-      </section>
-
-      <section id="analytics">
-        <h2>13. Advertising and analytics</h2>
-        <p>
-          MyHabits does not display third-party advertising and does not use habits, tasks,
-          reviews, voice notes, profile images, or Google Drive backup data for personalized ads.
-        </p>
-        <p>
-          If analytics, advertising, crash-reporting, or external diagnostic services are introduced
-          in the future, this Privacy Policy and the relevant in-app disclosures will be updated
-          before those services materially change how user data is handled.
-        </p>
-      </section>
-
-      <section id="sharing">
-        <h2>14. Sharing and external services</h2>
-        <p>MyHabits does not share personal habit or reflection data with third parties for commercial purposes.</p>
-        <p>Communication with external services may occur only where needed for selected functions, including:</p>
-        <ul>
-          <li>Google Play, for purchases and Premium entitlement management;</li>
-          <li>Google Sign-In, for account selection and authorization;</li>
-          <li>Google Drive, for optional backup and restore;</li>
-          <li>Android system services for notifications, storage, permissions, media recording, and device security.</li>
-        </ul>
-        <p>
-          Information may be disclosed when required by applicable law, valid legal process, or
-          where reasonably necessary to protect users, the application, or the developer from fraud,
-          abuse, or security threats.
-        </p>
-      </section>
-
-      <section id="security">
-        <h2>15. Security</h2>
-        <p>
-          MyHabits applies reasonable technical and organizational measures designed to protect data
-          handled by the app. Backup content is validated before restoration replaces local information.
-        </p>
-        <p>
-          No method of storage or transmission is completely secure. Users are responsible for
-          protecting their device, Google account, screen lock, and account-recovery methods.
-        </p>
-        <p>Recommended precautions include:</p>
-        <ul>
-          <li>using a secure device lock;</li>
-          <li>keeping Android and MyHabits updated;</li>
-          <li>protecting the connected Google account with strong authentication;</li>
-          <li>creating backups periodically;</li>
-          <li>reviewing reminders, permissions, and biometric settings.</li>
-        </ul>
-      </section>
-
-      <section id="retention">
-        <h2>16. Data retention</h2>
-        <p>
-          Local information remains on the device until the user edits or deletes it, resets the
-          application, clears its storage, or uninstalls MyHabits.
-        </p>
-        <p>
-          A Google Drive backup remains in the user's application-specific Drive storage until it is
-          replaced, deleted through supported functionality, removed through the user's Google account
-          controls, or otherwise removed by Google under its own policies.
-        </p>
-      </section>
-
-      <section id="deletion">
-        <h2>17. Data deletion and account disconnection</h2>
-        <p>Users can remove MyHabits information by:</p>
-        <ul>
-          <li>deleting habits, tasks, reviews, checklists, or voice notes inside the app where supported;</li>
-          <li>using reset or deletion controls available in MyHabits;</li>
-          <li>clearing MyHabits storage from Android settings;</li>
-          <li>uninstalling the application;</li>
-          <li>deleting the MyHabits backup or revoking MyHabits' Google account access.</li>
-        </ul>
-        <p>
-          Revoking Google authorization prevents future Drive access but does not automatically
-          preserve or restore local data. Deleting a backup means that backup can no longer be used
-          for restoration.
-        </p>
-        <p>
-          For questions about deletion or access revocation, contact
-          <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a>.
-        </p>
-      </section>
-
-      <section id="children">
-        <h2>18. Children</h2>
-        <p>
-          MyHabits is not specifically directed to children under 13. It is intended as a general
-          personal organization tool. Parents or guardians who believe a child has provided
-          information inappropriately may contact the developer for guidance.
-        </p>
-      </section>
-
-      <section id="rights">
-        <h2>19. Privacy rights and user control</h2>
-        <p>
-          Depending on applicable law, users may have rights relating to access, correction, deletion,
-          restriction, or objection. Because MyHabits primarily stores information locally, many of
-          these controls can be exercised directly by editing or deleting information on the device.
-        </p>
-        <p>
-          The developer may be unable to retrieve information that exists only on the user's device
-          or in the user's private Google Drive application-data storage without user cooperation.
-        </p>
-      </section>
-
-      <section id="changes">
-        <h2>20. Changes to this Privacy Policy</h2>
-        <p>
-          This Privacy Policy may be updated when MyHabits adds features, changes how information is
-          handled, or must address legal or platform requirements.
-        </p>
-        <p>
-          The “Last updated” date will be revised when changes are published. Material changes may
-          also be communicated inside the app or through the application's official store listing.
-        </p>
-      </section>
-
-      <section id="contact">
-        <h2>21. Contact</h2>
-        <p>Questions about this Privacy Policy or MyHabits' handling of information can be sent to:</p>
-        <p>
-          <strong>Email:</strong>
-          <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a><br>
-          <strong>Application:</strong> MyHabits<br>
-          <strong>Developer:</strong> Fernando<br>
-          <strong>Package:</strong> <code>cl.fesedebar.myhabitsplusone</code>
-        </p>
-      </section>
+<main class="shell">
+  <header class="hero">
+    <div class="brands">
+      <div class="brand habits"><div class="icon">+1%</div><span>MyHabits</span></div>
+      <div class="brand money"><div class="icon">$</div><span>MyMoney</span></div>
     </div>
+    <p class="eyebrow">Unified Privacy Policy</p>
+    <h1>Your routines and finances stay <span class="grad">under your control.</span></h1>
+    <p class="lead">This Privacy Policy applies to <strong>MyHabits</strong> and <strong>MyMoney</strong>, including when MyMoney is available as a module inside MyHabits and when either application is distributed separately. It explains how habits, tasks, financial records, voice notes, optional Google Drive backups, biometric protection, notifications and Premium access are handled.</p>
+    <div class="meta">
+      <div><span class="label">Last updated</span><strong>August 15, 2026</strong></div>
+      <div><span class="label">Applications</span><strong>MyHabits &amp; MyMoney</strong></div>
+      <div><span class="label">Developer</span><strong>Fernando</strong></div>
+      <div><span class="label">Contact</span><a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a></div>
+    </div>
+  </header>
 
-    <footer>
-      <p>© 2026 MyHabits. All rights reserved.</p>
-      <a class="top-link" href="#top">Back to top ↑</a>
-    </footer>
-  </main>
+  <nav class="toc" aria-label="Policy sections">
+    <a href="#scope">Scope</a><a href="#local">Local storage</a><a href="#habits">MyHabits data</a><a href="#money">MyMoney data</a><a href="#drive">Google Drive</a><a href="#google">Google data</a><a href="#audio">Voice notes</a><a href="#bio">Biometrics</a><a href="#billing">Premium</a><a href="#sharing">Sharing</a><a href="#security">Security</a><a href="#deletion">Deletion</a><a href="#contact">Contact</a>
+  </nav>
+
+  <section id="scope"><h2>1. Scope and privacy model</h2><p>MyHabits and MyMoney are personal organization applications designed around a <strong>local-first</strong> model. Core records are stored on the user's Android device and do not require a developer-hosted account.</p><p>The developer does not operate a server that receives users' habit histories, task histories, personal reflections, voice recordings, financial transactions, wallet balances or financial notes as part of normal local use.</p><p>Optional external services are used only when required for a feature selected by the user, such as Google Drive backup, Google Sign-In, Google Play Billing or Android system services.</p><div class="notice gold">MyMoney does not automatically connect to bank accounts, payment cards, crypto exchanges, brokers or lenders. Financial information is entered and managed by the user.</div></section>
+
+  <section id="local"><h2>2. Local storage</h2><p>By default, application data is stored locally on the Android device using application-private storage, local databases and preferences as required by each feature.</p><p>If the user clears application data, resets the application, uninstalls it, loses the device or otherwise loses access to local storage, information may be lost unless a valid backup exists.</p><p>MyHabits and MyMoney may maintain logically separate data stores even when both modules are presented within the same app experience.</p></section>
+
+  <section id="habits" class="h"><h2>3. Information handled by MyHabits</h2><p>MyHabits may store information entered or generated through personal use of the app, including:</p><ul><li>in-app display name and optional profile image;</li><li>habits and one-time tasks;</li><li>dates, times, recurrence rules, estimated duration, reminders and postponements;</li><li>habit completions, calendar history, streaks and progress statistics;</li><li>written reviews, notes and checklist items where supported;</li><li>voice notes and associated audio files;</li><li>Focus sessions and Daily Review information;</li><li>missions, achievements, rankings and badges calculated from in-app activity;</li><li>themes, time format, navigation preferences and other settings;</li><li>backup, restore, security and Premium entitlement information.</li></ul><p>This information is used to provide personal organization features such as reminders, calendars, history, statistics, Focus functions, reviews and restoration.</p></section>
+
+  <section id="money" class="m"><h2>4. Information handled by MyMoney</h2><p>MyMoney may store information entered or generated through use of the finance module, including:</p><ul><li>income, expenses and transfers;</li><li>transaction amounts, dates, times, descriptions and categories;</li><li>wallets created inside the app, such as cash, bank, crypto or broker wallets;</li><li>starting balances and calculated balances;</li><li>financial categories, category items and hidden-category preferences;</li><li>notes and checklist items associated with financial records;</li><li>currency, decimal-display preferences and supported daily limits;</li><li>personal reports, totals and statistics derived from locally stored entries;</li><li>backup, restore, security and Premium entitlement information.</li></ul><p>MyMoney uses this information to organize records, calculate balances and summaries, generate personal reports, apply user-defined limits and restore data when requested.</p><div class="notice gold">MyMoney is an organizational tool. It is not a bank, broker, exchange, lender, payment processor, tax adviser, investment adviser or financial adviser.</div></section>
+
+  <section id="drive"><h2>5. Optional Google Drive backup and restore</h2><p>MyHabits and MyMoney may offer optional backup and restore functionality using the Google account selected by the user. Google authorization is requested only when the user chooses to connect Drive.</p><div class="duo"><div class="mini"><h3>MyHabits backup</h3><p>Supported backups may include habits, tasks, history, completions, pauses, reviews, supported preferences, restoration metadata and supported voice-note audio files.</p></div><div class="mini"><h3>MyMoney backup</h3><p>Supported backups may include transactions, transfers, wallets, starting balances, categories, hidden-category settings, notes, checklist items and supported preferences.</p></div></div><p>MyMoney's private backup file is <code>mymoney_latest_backup.json</code>. New MyMoney backups use schema version 2 and compatible schema version 1 backups may still be restored.</p><p>Backup files are stored in Google Drive's application-specific private storage area (<code>appDataFolder</code>), rather than through general access to the user's visible Drive files. Backup content is validated before supported local information is replaced during restoration.</p></section>
+
+  <section id="google"><h2>6. Google account and Google user data</h2><p>Google Sign-In and Google Drive authorization are used only to identify the account selected by the user and provide requested backup or restore functionality. The applications do not receive or store the user's Google password.</p><p>The Drive integration is designed to use only:</p><p><code>https://www.googleapis.com/auth/drive.appdata</code></p><p>This authorization may be used to create or update application backups, check whether compatible backups exist, download and validate backups, restore information after a user request and manage application-created files inside private app-data storage.</p><p>MyHabits and MyMoney do not use this permission to read unrelated personal documents, photos, videos, spreadsheets or other visible Drive files.</p><h3>Google API Limited Use</h3><p>Use and transfer of information received from Google APIs is limited to providing user-facing functionality and follows the applicable Google API Services User Data Policy, including Limited Use requirements.</p><ul><li>Google user data is not sold.</li><li>Google user data is not shared with advertisers or data brokers.</li><li>Google user data is not used for personalized advertising.</li><li>Financial records are not used for credit scoring, lending or advertising profiles.</li><li>Google user data is not transferred to third parties except as necessary for a user-requested feature, security, legal compliance or valid user consent.</li><li>Human access is not permitted except for user-requested support, security or abuse investigation, or legal requirements.</li></ul><p><a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a></p></section>
+
+  <section id="audio" class="h"><h2>7. Voice notes and microphone access</h2><p>MyHabits may use the microphone when the user explicitly records a voice note. Recorded audio is used to save and play the user's own reflections and may be associated with habits, one-time tasks or dated reviews.</p><p>Voice-note audio is stored locally and may be included in supported optional Google Drive backups when the user initiates backup functionality. Voice recordings are not used for advertising or commercial profiling.</p></section>
+
+  <section id="profile" class="h"><h2>8. Profile image</h2><p>If the user chooses a profile image in MyHabits, the application may resize, crop or optimize it for display and performance. The image is used for the user's local profile experience and is not sold or used for advertising.</p></section>
+
+  <section id="bio"><h2>9. Biometric and device protection</h2><p>MyHabits and/or MyMoney may provide optional biometric or device-lock protection using Android system security mechanisms such as fingerprint, face authentication, PIN, pattern or device credentials.</p><p>The applications do not receive or store biometric templates. Verification is performed by Android and compatible device hardware.</p></section>
+
+  <section id="notifications"><h2>10. Notifications</h2><p>MyHabits may send user-configured notifications for habits, tasks, Focus sessions, Daily Review and related reminders. MyMoney may send notifications where a finance feature explicitly requires a user-configured reminder or system notification.</p><p>On Android versions that require permission, the operating system controls notification access. Notifications can be adjusted or disabled through application or Android settings.</p></section>
+
+  <section id="billing"><h2>11. Premium features and Google Play Billing</h2><p>MyHabits and MyMoney may offer Premium features or access tiers through Google Play. Premium functionality may include Google Drive backup and restore and other advanced functions identified inside the relevant application.</p><p>Payments, payment methods, renewals, cancellations and refunds are handled by Google Play. The applications do not receive or store full credit-card, debit-card or bank-payment details.</p><p>Limited purchase or entitlement information may be received from Google Play when necessary to determine whether Premium access is active, expired, cancelled or restored.</p></section>
+
+  <section id="analytics"><h2>12. Advertising, analytics and tracking</h2><p>MyHabits and MyMoney do not display third-party advertising and do not use habit records, task records, voice notes, personal reviews, financial records or Google Drive backup data for personalized advertising.</p><p>The applications are designed without developer-operated behavioral advertising profiles. If analytics, crash reporting, advertising or external diagnostic services are introduced in a future release in a way that materially changes data handling, this policy and the relevant store disclosures will be updated.</p></section>
+
+  <section id="not-collected"><h2>13. Information not intentionally collected for unrelated purposes</h2><p>Unless a future feature clearly discloses otherwise before use, the applications do not intentionally:</p><ul><li>collect bank login credentials;</li><li>collect Google account passwords;</li><li>read SMS messages, email, contacts or call history;</li><li>read unrelated files in Google Drive;</li><li>sell habits, tasks, reviews, voice notes or financial records;</li><li>provide financial records to lenders, employers, insurers or data brokers;</li><li>use personal activity or finance data for personalized advertising;</li><li>create creditworthiness, insurance, employment or advertising profiles from app records.</li></ul></section>
+
+  <section id="sharing"><h2>14. Sharing and external services</h2><p>Personal habit, reflection and financial data is not shared with third parties for commercial advertising or data-broker purposes.</p><p>Communication with external services may occur where necessary for selected functions, including Google Play for purchases and Premium entitlement management, Google Sign-In for account selection, Google Drive for optional backup and restore, and Android system services for permissions, notifications, media recording and device security.</p><p>Information may also be disclosed if required by applicable law, valid legal process or where reasonably necessary to protect users, the applications or the developer from fraud, abuse or security threats.</p></section>
+
+  <section id="security"><h2>15. Security</h2><p>Reasonable technical measures are used to protect information handled by the applications, including application-private local storage, Android security mechanisms, limited Google Drive access and validation of supported backup content before restoration.</p><p>No storage or transmission method can guarantee absolute security. Users are responsible for protecting their device, Google account, screen lock and account-recovery methods.</p><ul><li>Use a secure device lock.</li><li>Keep Android and the applications updated.</li><li>Protect the connected Google account with strong authentication.</li><li>Create periodic backups if backup functionality is used.</li><li>Review important habit, task and financial records for accuracy.</li></ul></section>
+
+  <section id="retention"><h2>16. Data retention</h2><p>Local information remains on the device until the user edits or deletes it, clears application storage, resets the application or uninstalls it.</p><p>Google Drive backup information remains in the user's application-specific Drive storage until it is replaced, deleted through supported functionality, removed through the user's Google account controls or otherwise removed by Google under its own policies.</p><p>Purchase entitlement information is retained or made available according to Google Play's billing and purchase systems and the application's need to determine access rights.</p></section>
+
+  <section id="deletion"><h2>17. Data deletion and Google account disconnection</h2><p>Users can remove application information by deleting supported records inside the relevant application, using available reset or deletion controls, clearing application storage through Android settings, uninstalling the application, deleting supported backups or revoking the application's Google account access.</p><p>Revoking Google authorization prevents future Drive access but does not automatically preserve, restore or erase unrelated local information. Deleting a backup means that backup can no longer be used for restoration.</p><p>For questions about deletion or Google authorization, contact <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a>.</p></section>
+
+  <section id="children"><h2>18. Children</h2><p>MyHabits and MyMoney are not specifically directed to children under 13. They are intended as general personal organization tools. A parent or guardian who believes a child has provided information inappropriately may contact the developer for guidance.</p></section>
+
+  <section id="rights"><h2>19. Privacy rights and user control</h2><p>Depending on applicable law, users may have rights relating to access, correction, deletion, restriction or objection. Because the applications primarily store user-created content locally, many of these controls can be exercised directly on the device.</p><p>The developer may be unable to retrieve information that exists only on the user's device or in the user's private Google Drive application-data storage without the user's cooperation.</p></section>
+
+  <section id="financial" class="m"><h2>20. MyMoney financial disclaimer</h2><p>MyMoney calculations, balances, reports, limits and summaries depend on information entered by the user and may contain errors or omissions.</p><p>Nothing in MyMoney constitutes financial, legal, accounting, tax, credit or investment advice. Users remain responsible for verifying their own records and making their own financial decisions.</p></section>
+
+  <section id="changes"><h2>21. Changes to this Privacy Policy</h2><p>This Privacy Policy may be updated when MyHabits or MyMoney adds features, changes how information is handled or must address legal, Google Play or Google API requirements.</p><p>The “Last updated” date will be revised when changes are published. Material changes may also be communicated inside the applications or through their official store listings when appropriate.</p></section>
+
+  <section id="contact"><h2>22. Contact and applications covered</h2><p><strong>Email:</strong> <a href="mailto:fesedebar@gmail.com">fesedebar@gmail.com</a><br><strong>Developer:</strong> Fernando</p><div class="duo"><div class="mini"><h3>MyHabits</h3><p>Application: MyHabits<br>Package: <code>cl.fesedebar.myhabitsplusone</code></p></div><div class="mini"><h3>MyMoney</h3><p>Application: MyMoney<br>Package: <code>cl.fesedebar.mymoney</code></p></div></div></section>
+
+  <footer><div class="badges"><span>Local-first</span><span>No third-party ads</span><span>Private Drive backups</span></div><p>© 2026 MyHabits &amp; MyMoney. All rights reserved.</p><a href="#top">Back to top ↑</a></footer>
+</main>
 </body>
 </html>
